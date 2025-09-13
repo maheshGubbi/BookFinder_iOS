@@ -73,6 +73,22 @@ struct SavedBook: Identifiable {
 2. Open `BookFinder.xcodeproj` in Xcode
 3. Build and run the project
 
+### Command Line Build Options
+
+For building from the command line, two scripts are provided:
+
+1. **[build_simulator.sh](file:///Users/maheshgubbi/Documents/Trials/BookFinder/build_simulator.sh)** - Builds the app for iOS Simulator
+2. **[build_and_run.sh](file:///Users/maheshgubbi/Documents/Trials/BookFinder/build_and_run.sh)** - Builds and runs the app in iOS Simulator
+
+To use these scripts:
+```bash
+# Make the script executable
+chmod +x build_simulator.sh
+
+# Run the script
+./build_simulator.sh
+```
+
 ## 🧪 Testing
 
 The app includes unit tests for:
@@ -100,4 +116,3 @@ While this implementation is iOS-specific, the architecture allows for cross-pla
 - **Platform-specific**: Views and Services would need to be reimplemented for other platforms
 - **Networking**: Could use platform-specific networking libraries or cross-platform solutions like Alamofire
 - **Storage**: Local storage implementation would vary by platform
-
