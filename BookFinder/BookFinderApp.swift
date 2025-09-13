@@ -2,7 +2,7 @@
 //  BookFinderApp.swift
 //  BookFinder
 //
-//  Created by MaheshGubbi on 12/09/25.
+//  Created by MaheshGubbi on 10/09/25.
 //
 
 import SwiftUI
@@ -11,7 +11,7 @@ import SwiftUI
 struct BookFinderApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            BookSearchView()
         }
     }
 }
